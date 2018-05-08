@@ -5,7 +5,7 @@ Caso esteja com pressa, dê uma olhada na [sessão 6](https://github.com/getheim
 
 # Início 
 
-Para a QConSP 2018 a Conductor Tecnologia disponibilizou uma demostração do coordenador do *Heimdall*. Todo o desafio será feito a partir dessa página.
+Para a QConSP 2018 a Conductor Tecnologia disponibilizou uma demostração do orquestrador de API's, o *Heimdall*. Todo o desafio será feito a partir dessa página.
 
 Visite a página http://demo.getheimdall.io/
 
@@ -20,7 +20,7 @@ Na página inicial faça o login usando as credenciais abaixo.
 
 Ao fazer o login você é apresentado com a página principal do *Heimdall*. Nela está uma lista com todas as API's cadastradas. O menu na lateral esquerda da tela mostra os principais recursos oferecidos. Você pode usar a seta no canto inferior esquerdo para expandir o menu e ter uma descrição melhor do que é cada um dos símbolos.
 
-Nesse momento vamos focar na criação de uma API. Para tal tenha certeza que você está na sessão de API's. No canto inferior direito está o botão para adicionar uma nova API (Add new API). Ao clicar nesse botão você é redirecionado para a página de criação de API. Nessa página você vai definir o nome, versão, descrição e basepath (**lembre-se desse valor do basepath, ele vai ser importante para chegar ao resultado**) da sua API. Você também pode definir o Status da sua API, como estamos cadastrando uma API que vamos querer testar, deixe o Status "ativo". Nesse ponto você também deverá escolher um Environment par vincular a sua API. Para o desafio da QConSP 2018 um Environment padrão já está cadastrado.
+Nesse momento vamos focar na criação de uma API. Para tal tenha certeza que você está na sessão de API's. No canto inferior direito está o botão para adicionar uma nova API (Add new API). Ao clicar nesse botão você é redirecionado para a página de criação de API. Nessa página você vai definir o nome, versão, descrição e basepath da sua API (**lembre-se desse valor do basepath, ele vai ser importante para chegar ao resultado**). Você também pode definir o Status da sua API, como estamos cadastrando uma API que vamos querer testar, deixe o Status "ativo". Nesse ponto você também deverá escolher um Environment par vincular a sua API. Para o desafio da QConSP 2018 um Environment padrão já está cadastrado.
 
 Ao preencher todos os campos e selecionar o Environment, clique no botão de salvar (Save.) Uma mensagem de sucesso deve aparecer e você será redirecionado para a listagem de API's, com a sua nova API sendo mostrada.
 
@@ -64,7 +64,7 @@ Para o desafio vamos usar o Interceptor "MOCK". Clique e arraste o Interceptor M
 2. Criando API
     * Clique em Add new API e preencha todos os campos
     * Lembre-se do *basepath*, ele é importante para o teste do seu trabalho
-    * O Environment já está cadastrado para a QConSP 2018.
+    * O Environment já está cadastrado para a QConSP 2018
 
 3. Criando um Resource
     * Na lista de API clique na API que você criou
@@ -88,13 +88,12 @@ Para o desafio vamos usar o Interceptor "MOCK". Clique e arraste o Interceptor M
     * Salve o Interceptor
     * Vá ao final da págína e clique em Save Changes
 
-
 ---
 ## 7. Testando seu trabalho
 
 Vamos testar o seu trabalho. Para isso vamos precisar de duas informações que você criou no processo.
 * *basepath* - é basepath que você setou na sua API 
-* *path* - é o *path* do Operation que você criou
+* *path* - é o path do Operation que você criou
 
 Para testar abra uma nova aba no browser e visite o site *https://gateway.getheimdall.io/basepath/path/* substituindo os valores que você criou.
 
@@ -104,7 +103,6 @@ Caso os valores setados tenha sido:
 * *path* = mockoperation
 
 Então o seu teste será: *https://gateway.getheimdall.io/qcontest/mockoperation/*
-
 
 ---
 ## 8. Agradecimento
