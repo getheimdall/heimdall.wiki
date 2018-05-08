@@ -1,7 +1,7 @@
 This is the tutorial for the challenge at QConSP 2018.
 Complete the challenge to win prizes.
 
-If you are inr a hurry, check out [section 6](https://github.com/getheimdall/heimdall/wiki/Desafio-QCon-S%C3%A3o-Paulo-2018#6-tldr) ;)
+If you are inr a hurry, check out [section 6](https://github.com/getheimdall/heimdall/wiki/QConSP-2018-Challenge#6-tldr) ;)
 
 # Begin
 
