@@ -1,7 +1,7 @@
 Esse é um tutorial para a desafio oferecido na QConSP 2018.
 Complete o desafio para ganhar prêmios!
 
-Caso esteja com pressa, dê uma olhada na sessão 6 ;)
+Caso esteja com pressa, dê uma olhada na [sessão 6](https://github.com/getheimdall/heimdall/wiki/Desafio-QCon-S%C3%A3o-Paulo-2018#6-tldr) ;)
 
 # Início 
 
