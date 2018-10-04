@@ -8,7 +8,7 @@
       * [[Archetype]]
     * [[OAuth 2.0]]
 
-* Portuguese
+* Português
   * [[Introdução]]
   * [[Iniciando Heimdall]]
   * Funcionalidades
