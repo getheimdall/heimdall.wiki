@@ -3,7 +3,7 @@ Heimdall is composed of six modules, where three of them are central to the proj
 ### Config
 [Spring Cloud Config](http://cloud.spring.io/spring-cloud-config/spring-cloud-config.html) is a horizontally scalable centralized configuration service for distributed systems. It uses a pluggable repository layer that currently supports local storage, Git, and Subversion. 
 
-In this project, we use `native profile` which loads config files from the local classpath. You can look into `shared` directory in [Config service resources](../../tree/master/heimdall-config/). Now, when Heimdall-api requests its configuration, Config service responds with `shared/application-api.yml`.
+In this project, we use `native profile` which loads config files from the local classpath. You can look into `shared` directory in [Config service resources](../../heimdall/tree/master/heimdall-config/). Now, when Heimdall-api requests its configuration, Config service responds with `shared/application-api.yml`.
 
 ### Gateway
 We built our algorithm on top of [Netflix Zuul](https://github.com/Netflix/zuul). We put some steroids on the Zuul Filters and added some criteria to make the routes matching more rigid (like the **HTTP Verb** on the match). Plus, to manage the request/response and Zuul Filters flow, we applied a message broker ([RabbitMQ](https://www.rabbitmq.com/)) to communicate with the API.
