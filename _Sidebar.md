@@ -16,6 +16,7 @@
     * [[Cache|Cache Interceptor]]
     * [[Cache Clear|Cache Clear Interceptor]]
     * [[Identifier|Identifier Interceptor]]
+    * [[Log Masker|Log Masker Interceptor]]
 
   * Features
     * [[Middleware]]
@@ -38,6 +39,7 @@
     * [[Cache|Interceptador Cache]]
     * [[Cache Clear|Interceptador Cache Clear]]
     * [[Identifier|Interceptador Identifier]]
+    * [[Log Masker|Interceptador Log Masker]]
 
   * Funcionalidades
     * [[Middleware|Middleware pt_BR]]
