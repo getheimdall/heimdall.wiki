@@ -30,10 +30,10 @@ Heimdall by default logs the body, headers and URI from every request and respon
 }
 ```
 
-**body**: true to remove the body from the logs, false otherwise
+**body**: true to remove the body from the logs, false/empty otherwise
 
-**uri**: true to remove the uri from the logs, false otherwise
+**uri**: true to remove the uri from the logs, false/empty otherwise
 
-**headers**: true to remove the headers from the logs, false otherwise
+**headers**: true to remove the headers from the logs, false/empty otherwise
 
 **ignoredHeaders**: if empty and **headers** is true, all headers will be deleted. If a list of headers is specified, only those will be removed
