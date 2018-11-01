@@ -2,7 +2,7 @@
 The Middleware interceptor is a more powerful version of the [[Custom Interceptor]]. A more comprehensive explanation of what is, when and how to use a Middleware can be found [[here|Middleware]].
 
 ## Details
-![Middleware](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/middleware.png)
+![Middleware](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/middleware.png)
 
 **Name**: Simple name for your interceptor
 
