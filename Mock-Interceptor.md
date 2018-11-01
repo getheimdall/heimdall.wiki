@@ -2,7 +2,7 @@
 The Mock interceptor can be used to create a simple response for testing purposes.
 
 ## Details
-![Mock](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/mock.png)
+![Mock](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/mock.png)
 
 **Name**: Simple name for your interceptor
 
