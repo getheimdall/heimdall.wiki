@@ -2,7 +2,7 @@
 Heimdall by default logs the body, headers and URI from every request and response. The Log Masker interceptor allows the user to remove any of those information from the log.
 
 ## Details
-![LogMasker](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/log_masker.png)
+![LogMasker](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/log_masker.png)
 
 **Name**: Simple name for your interceptor
 
