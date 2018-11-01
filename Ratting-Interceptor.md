@@ -2,7 +2,7 @@
 The Ratting interceptor can be used to limit the number of requests. If the amount of requests exceeds the value set with this interceptor any extra request will receive a HTTP 429 status indicating too many requests.
 
 ## Details
-![Mock](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/ratting.png)
+![Ratting](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/ratting.png)
 
 **Name**: Simple name for your interceptor
 
