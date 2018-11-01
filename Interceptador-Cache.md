@@ -2,7 +2,7 @@
 O interceptador de Cache é normalmente utiliado em conjuto com o [[Interceptador Cache Clear]] para prover o cache de respostas das requisições. Quando o interceptador é acionado ele só vai encaminhar a requisição se a resposta não estiver no cache. Uma vez que a resposta esteja no cache, essa será enviada de volta.
 
 ## Detalhes
-![Cache](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/cache.png)
+![Cache](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/cache.png)
 
 **Name**: Um nome simples para seu interceptador
 
