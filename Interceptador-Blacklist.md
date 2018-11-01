@@ -2,7 +2,7 @@
 O interceptador de Blacklist pode ser utilizado para bloquear o acesso de uma lista de ip's a qualquer Api, Plan, Resource ou Operation. Quando o ip que originou a requisição está na blacklist a requisição será bloqueada e uma resposta com o código HTTP 401 UNAUTHORIZED será enviada.
 
 ## Detalhes
-![Blacklist](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/blacklist.png)
+![Blacklist](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/blacklist.png)
 
 **Name**: Um nome simples para seu interceptador
 
