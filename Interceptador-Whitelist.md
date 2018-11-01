@@ -2,7 +2,7 @@
 O interceptador de Whitelist pode ser utilizado para liberar o acesso de uma lista de ip's a qualquer Api, Plan, Resource ou Operation. Quando o ip que originou a requisição não está na whitelist a requisição será bloqueada e uma resposta com o código HTTP 401 UNAUTHORIZED será enviada.
 
 ## Detalhes
-![Whitelist](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/whitelist.png)
+![Whitelist](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/whitelist.png)
 
 **Name**: Um nome simples para seu interceptador
 
