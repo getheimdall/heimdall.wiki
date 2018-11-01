@@ -2,7 +2,7 @@
 This interceptors adds a unique identifier header to the request to improve traceability of it.
 
 ## Details
-![Identifier](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/identifier.png)
+![Identifier](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/identifier.png)
 
 **Name**: Simple name for your interceptor
 
