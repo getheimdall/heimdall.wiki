@@ -2,7 +2,7 @@
 Esse interceptador adiciona um header com um identificador único a requisição para auxiliar na rastreabilidade.
 
 ## Detalhes
-![Identifier](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/identifier.png)
+![Identifier](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/identifier.png)
 
 **Name**: Um nome simples para seu interceptador
 
