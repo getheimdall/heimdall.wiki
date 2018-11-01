@@ -2,7 +2,7 @@
 The Client Id interceptor is used to check if the request send the Client Id that is registered for the Api. For this interceptor to work an App needs to be created in Heimdall and added to a Plan that is associated to the Api.
 
 ## Details
-![ClientId](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/client_id.png)
+![ClientId](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/client_id.png)
 
 **Name**: Simple name for your interceptor
 
