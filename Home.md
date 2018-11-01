@@ -11,15 +11,7 @@
 
 ## What is Heimdall
 
-Heimdall is an API orchestrator, providing a simple way to manipulate request/response and uncoupling it from your business domain, granting more flexibility and customization to your API.
-
-<p align="center"> 
-<img src="https://raw.githubusercontent.com/getheimdall/heimdall/master/.github/screenshot-api-index.png" width="160px" title="List of API">    
-<img src="https://raw.githubusercontent.com/getheimdall/heimdall/master/.github/screenshot-api-detail.png" width="160px" title="API detail">
-<img src="https://raw.githubusercontent.com/getheimdall/heimdall/master/.github/screenshot-login.png" width="160px" title="Login Page">
-<img src="https://raw.githubusercontent.com/getheimdall/heimdall/master/.github/screenshot-api-interceptores.png" width="160px" title="Create interceptors">
-<img src="https://raw.githubusercontent.com/getheimdall/heimdall/master/.github/screenshot-api-resources.png" width="160px" title="Create resources">
-</p>
+Heimdall is a open source project developed by [Conductor Tecnologia SA](http://www.conductor.com.br) with the objective to provide an API Orchestrator solution. Feel free to manage your apis in a easy way. The plataform allows to manage your apis in real time, making possible the centralization of all api requests. Providing control, traceability, security and customization of your requests and responses. The Heimdall toolkit was developed with objective to provide the most flexible structure possible to give you the power to manage your Api.
 
 ### Features
 * Gateway
