@@ -2,7 +2,7 @@
 The Access Token interceptor is used to check if the request send the Access Token that is registered for the Api. For this interceptor to work an Access Token needs to be created in Heimdall and added to a Plan that is associated to the Api.
 
 ## Details
-![AccessToken](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/access_token.png)
+![AccessToken](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/access_token.png)
 
 **Name**: Simple name for your interceptor
 
