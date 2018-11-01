@@ -2,7 +2,7 @@
 The Cache interceptor is usually used in tandem with the [[Cache Clear Interceptor]] to provide the caching of requests. When this interceptor is triggered it will only call your back end if a cache is unavailable. Once the response is cache it will return the cached response.
 
 ## Details
-![Cache](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/cache.png)
+![Cache](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/cache.png)
 
 **Name**: Simple name for your interceptor
 
