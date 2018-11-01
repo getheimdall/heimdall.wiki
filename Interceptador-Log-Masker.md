@@ -2,7 +2,7 @@
 Por padrão o Heimdall loga o corpo, cabeçalhos e URI de todas as requisições e respostas. O interceptador Log Masker permite que o usuário escolha quais dessas informações não devem ser logadas.
 
 ## Detalhes
-![LogMasker](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/log_masker.png)
+![LogMasker](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/log_masker.png)
 
 **Name**: Um nome simples para seu interceptador
 
