@@ -2,7 +2,7 @@
 The Whitelist interceptor can be used allow a list of ip's to access any Api, Plan, Resource or Operation. When the ip that originated the request is in the whitelist the request will not be blocked, if the request originated from any other ip a response with the Http status 401 UNAUTHORIZED will be sent back.
 
 ## Details
-![Whitelist](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/whitelist.png)
+![Whitelist](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/whitelist.png)
 
 **Name**: Simple name for your interceptor
 
