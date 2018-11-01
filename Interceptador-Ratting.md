@@ -2,7 +2,7 @@
 O interceptador de Ratting pode ser utilizado para limitar a quantidade de requisições. Se a quantidade de requisições exceder o valor setado nesse interceptador por tempo setado, qualquer requisição extra irá receber uma resposta HTTP 429 indicando limite de requisições.
 
 ## Detalhes
-![Ratting](https://github.com/marceloaguiarr/heimdallwiki/blob/master/assets/img/interceptors/ratting.png)
+![Ratting](https://github.com/getheimdall/heimdall/blob/master/docs/assets/img/interceptors/ratting.png)
 
 **Name**: Um nome simples para seu interceptador
 
