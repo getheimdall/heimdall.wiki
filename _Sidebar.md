@@ -22,6 +22,7 @@
     * [[Middleware]]
       * [[Archetype]]
     * [[OAuth 2.0]]
+    * [[Scopes]]
 
 * Português
   * [[Introdução]]
@@ -45,3 +46,4 @@
     * [[Middleware|Middleware pt_BR]]
       * [[Archetype|Archetype pt_BR]]
     * [[OAuth 2.0|OAuth 2.0 pt_BR]]
+    * [[Escopos]]
