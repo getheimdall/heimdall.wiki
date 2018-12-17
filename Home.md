@@ -29,5 +29,8 @@ Heimdall is a open source project developed by [Conductor Tecnologia SA](http://
    * Authentication
    * Authorization
 
+### Awards
+Heimdall received the [Relatório Bancário 2018](http://cantarinobrasileiro.com.br/) award for the best `Cloud Solution` in the Brazilian financial sector for 2018.
+
 ### Other
 Heimdall took part of QCon 2018 São Paulo. During that event we had a [[Challenge|QConSP 2018 Challenge]] ([[Português|Desafio QCon São Paulo 2018]]) for the attenders.
