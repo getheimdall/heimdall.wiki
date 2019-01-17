@@ -136,7 +136,7 @@ Navigate to the Interceptors tab and select your new Resource and operation. Now
 {
   "providerId": 1,
   "typeOAuth":"AUTHORIZE",
-  "privateKey": "<ClientId>",
+  "privateKey": "<someKey>",
   "timeAccessToken": 600,
   "timeRefreshToken": 1800
 }
@@ -146,7 +146,7 @@ Navigate to the Interceptors tab and select your new Resource and operation. Now
 
 `typeOAuth`: for both password and implicit flow the type should be `AUTHORIZE`
 
-`privateKey`: your App's client id
+`privateKey`: your private key
 
 `timeAccessToken`: expiration time in seconds for your access token
 
@@ -164,13 +164,13 @@ To do that navigate to the Interceptors tab and select the Resource you want to 
 ```json
 {
   "typeOAuth": "VALIDATE",
-  "privateKey": "<ClientId>"
+  "privateKey": "<someKey>"
 }
 ```
 
 `typeOAuth`: the `VALIDATE` indicates that this resource is protected by the OAuth validation
 
-`privateKey`: App clientId
+`privateKey`: must be used the same private key from the `AUTHORIZE` Interceptor.
 
 From this point on the setup is completed and you are ready to start one of the flows.
  
