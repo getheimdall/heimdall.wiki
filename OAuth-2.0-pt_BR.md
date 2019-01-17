@@ -150,7 +150,7 @@ Na aba Interceptors selecione o Resource e Operation que acabaram de ser criados
 
 `typeOAuth`: para os fluxos listados nesse documento do tipo deve ser `AUTHORIZE`
 
-`privateKey`: alguma palavra secreta
+`privateKey`: sua palavra secreta
 
 `timeAccessToken`: tempo em segundos para expiração do access token
 
@@ -174,7 +174,7 @@ Para isso na aba de Interceptors selecione o Resource que deseja proteger com o 
 
 `typeOAuth`: o tipo `VALIDATE` indica que nesse resource será feita a validação antes de acesso ao recurso
 
-`privateKey`: deve ser utilizada a mesma palavra secreta utilizada no Interceptador do tipo `AUTHORIZE` a ser utilizado.
+`privateKey`: deve ser utilizada a mesma palavra secreta utilizada no Interceptador do tipo `AUTHORIZE`.
 
  A partir desse ponto o setup está pronto para iniciar um dos fluxos indicados abaixo.
  
