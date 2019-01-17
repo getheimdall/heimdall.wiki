@@ -140,7 +140,7 @@ Na aba Interceptors selecione o Resource e Operation que acabaram de ser criados
 {
   "providerId": 1,
   "typeOAuth":"AUTHORIZE",
-  "privateKey": "<ClientId>",
+  "privateKey": "<someKey>",
   "timeAccessToken": 600,
   "timeRefreshToken": 1800
 }
@@ -150,7 +150,7 @@ Na aba Interceptors selecione o Resource e Operation que acabaram de ser criados
 
 `typeOAuth`: para os fluxos listados nesse documento do tipo deve ser `AUTHORIZE`
 
-`privateKey`: ClientId do App criado
+`privateKey`: alguma palavra secreta
 
 `timeAccessToken`: tempo em segundos para expiração do access token
 
@@ -168,13 +168,13 @@ Para isso na aba de Interceptors selecione o Resource que deseja proteger com o 
 ```json
 {
   "typeOAuth": "VALIDATE",
-  "privateKey": "<ClientId>"
+  "privateKey": "<someKey>"
 }
 ```
 
 `typeOAuth`: o tipo `VALIDATE` indica que nesse resource será feita a validação antes de acesso ao recurso
 
-`privateKey`: ClientId do App criado
+`privateKey`: deve ser utilizada a mesma palavra secreta utilizada no Interceptador do tipo `AUTHORIZE` a ser utilizado.
 
  A partir desse ponto o setup está pronto para iniciar um dos fluxos indicados abaixo.
  
