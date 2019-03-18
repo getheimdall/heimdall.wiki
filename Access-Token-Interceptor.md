@@ -12,6 +12,7 @@ The Access Token interceptor is used to check if the request send the Access Tok
 
 * Life cycles allowed:
   * Api
+  * Plan
   * Resource
   * Operation
 
