@@ -1,4 +1,4 @@
-Esse projeto é o archetype para um Middleware do Heimdall. Ele provê um projeto de um middleware simples como base para o desenvolvimento.
+O Heimdall provê um [Archetype](https://github.com/getheimdall/middleware-archetype) para o Middleware. Ele provê um projeto de um middleware simples como base para o desenvolvimento.
 
 ### Como utilizar
 
