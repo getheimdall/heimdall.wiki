@@ -1,8 +1,8 @@
-This is the archetype for an Heimdall Middleware. It provides a simple functional middleware as a base for development.
+Heimdall provides a [Middleware Archetype](https://github.com/getheimdall/middleware-archetype), it provides a simple functional middleware as a base for development.
 
 ### How to use
 
-Clone or download this repository and use this command in the root directory
+Clone or download the repository and use this command in the root directory
 
 `mvn install`
 
