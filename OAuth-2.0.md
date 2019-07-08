@@ -7,7 +7,7 @@ Heimdall implements two OAuth 2.0 flows: _Password_ and _Implicit_
   * [[App creation|OAuth 2.0#app-creation]]
   * [[Provider|OAuth 2.0#provider]]
     * [[Creation|OAuth 2.0#creation]]
-    * [[Utilisation|OAuth 2.0#utilisation]]
+    * [[Utilization|OAuth 2.0#utilization]]
 * [[Authorization endpoints|OAuth 2.0#authorization-endpoints]]
   * [[Endpoint creation|OAuth 2.0#endpoint-creation]]
   * [[Interceptor addition|OAuth 2.0#interceptor-addition]]
@@ -79,7 +79,7 @@ This option shows a POST request with a json body that contains your Provider in
  
 `providerParams.value`: default value, leave blank to use the request value
 
-#### Utilisation
+#### Utilization
 
 To use the Provider you are going to need its id. To access that information select the option `GET -  Find all providers with filter and pageable` a search using the name of your provider. 
 
